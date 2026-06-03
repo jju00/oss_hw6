@@ -1,0 +1,7 @@
+services:
+  fastapi:
+    build: .
+    container_name: hw6-fastapi
+    ports:
+      - "80:8000"
+    restart: always
